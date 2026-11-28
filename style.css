@@ -1,0 +1,1520 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+    --bg: #010101;
+    --surface: #1A1516;
+    --surface-light: #1A1516;
+
+    --accent: #A6001C;
+    --accent-hover: #A6001C;
+
+    --text: #E5E5E5;
+    --muted: #91898A;
+
+    --highlight: #FFB35D;
+    --border: #1A1516;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--text);
+}
+
+/* HEADER */
+
+.header {
+    height: 60px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--highlight);
+    
+    font-size: 24px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.logo span {
+    margin-left: 8px;
+    color: var(--highlight);
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: .2s;
+}
+
+nav a:hover {
+    color: var(--highlight);
+}
+
+.cart-button {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    color: var(--text);
+    border-radius: 3px;
+    transition: .2s;
+}
+
+.cart-label {
+    padding: 12px 16px;
+}
+
+.cart-count {
+    padding: 12px 16px;
+    border-left: 1px solid var(--highlight);
+    min-width: 42px;
+    text-align: center;
+}
+
+.cart-button:hover {
+    color: var(--highlight);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    
+    align-items: top;
+    justify-content: center;
+    text-align: center;
+
+    background-image: url("images/hero.jpg");
+    background-size:cover;
+    background-position: center 60%;
+    background-repeat: no-repeat;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--highlight);
+    font-size: clamp(64px, 6vw, 120px);
+    line-height: 0.8;
+    margin-top: 60px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.hero-content > p{
+    color: var(--highlight);
+    font-size: 20px;
+    line-height: 1;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.main-button {
+    display: inline-block;
+    background: var(--bg);
+    color: var(--text);
+    border: none !important;
+    border-radius: 3px;
+    padding: 14px 25px;
+    transition: .2s;
+}
+
+.main-button:hover {
+    background-color: var(--accent);
+    color: var(--highlight);
+    border-color: var(--accent);
+}
+
+/* MENU */
+
+.menu-section {
+    padding: 90px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.about-section h2,
+.delivery-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--highlight);
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* FILTERS */
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filters input,
+.filters select,
+.checkout-modal input,
+.checkout-modal textarea {
+    width: 100%;
+    padding: 14px;
+    background: var(--surface);
+    border: 1px solid var(--muted);
+    border-radius: 3px;
+    color: var(--text);
+    outline: none;
+}
+
+.filters input:focus,
+.filters select:focus,
+.checkout-modal input:focus,
+.checkout-modal textarea:focus {
+    border-color: var(--text);
+}
+
+.filters input::placeholder,
+.checkout-modal input::placeholder,
+.checkout-modal textarea::placeholder {
+    color: var(--muted);
+}
+
+/* PRODUCT CARDS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 22px;
+    margin: 80px 0;
+}
+
+.product-card {
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.product-image {
+    width: 100%;
+    aspect-ratio: 4 / 4.5;
+    object-fit: cover;
+    border-radius: 3px;
+    background: var(--surface);
+    transition: .3s;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.015);
+}
+
+.product-category {
+    color: var(--accent);
+    font-size: 12px;
+    margin: 15px 0 7px;
+}
+
+.product-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 13px;
+}
+
+.product-description {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+.product-weight {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 5px 0 12px;
+}
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--highlight);
+}
+
+.add-button {
+    padding: 9px 13px;
+    border: none;
+    background: var(--surface);
+    color: var(--highlight);
+    border-radius: 3px;
+    transition: .2s;
+}
+
+.add-button:hover {
+    background: var(--accent);
+    color: var(--highlight);
+}
+
+#emptyMessage {
+    text-align: center;
+    color: var(--muted);
+    padding: 40px;
+}
+
+/* CATEGORIES */
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 35px 0;
+}
+
+.category-card {
+    min-width: 0;
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(
+        to bottom,
+        var(--surface) 35%,
+        rgba(87, 87, 87, 0.3) 40%,
+        var(--muted) 100%
+    );
+    color: var(--text);
+    border: 2px solid var(--border);
+    border-radius: 3px;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    cursor: pointer;
+    transition: .3s ease;
+    position: relative;
+}
+
+.category-card h3 {
+    padding: 18px 20px;
+    font-size: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.category-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    position: absolute;
+    right: 0;
+    bottom: -70px;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card.active {
+    background: linear-gradient(
+        to bottom,
+        var(--surface) 0%,
+        var(--surface) 35%,
+        rgba(166, 0, 28, 0.4) 80%,
+        var(--accent) 100%
+    );
+}
+
+.category-card.active h3 {
+    color: var(--highlight);
+}
+
+
+/* DELIVERY */
+
+.delivery-section {
+    padding: 80px 10%;
+    display: grid;
+    background-image: url("/images/bgdelivery.png");
+    background-size:cover;
+    background-position: center ;
+    background-repeat: no-repeat;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.delivery-section > div:first-child > p:last-child {
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+.delivery-info {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 20px;
+    align-items: center;
+    color: var(--text);
+}
+
+.delivery-info span {
+    color: var(--highlight);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+/* ABOUT */
+
+.about-section {
+    min-height: 750px;
+
+    background-image: url("images/Vector.jpg");
+    background-size: 100%;
+    background-position: center 5%;
+    background-repeat: no-repeat;
+    
+    text-align: end;
+    padding: 85px 20px;
+}
+
+/* MUSIC */
+.music-section {
+    min-height: 800px;
+    background: var(--bg);
+    padding: 100px 8%;
+    color: #e5e5e5;
+    box-sizing: border-box;
+}
+
+.music-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+.music-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 15px 0;
+    color: var(--highlight);
+}
+
+.music-description {
+    color: var(--muted);
+    margin-bottom: 50px;
+}
+
+/* МУЗИЧНИЙ ПЛЕЄР */
+.music-player {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    height: 240px;
+
+    gap: clamp(12px, 2vw, 30px);
+    box-sizing: border-box;
+}
+.music-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    border: none;
+    color: var(--highlight);
+    font-size: 24px;
+    border-radius: 100%;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.music-arrow:hover {
+    
+    background: var(--accent);
+    border-radius: 100%;
+}
+
+/* ВІНІЛ І ОБКЛАДИНКА */
+.music-center {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex: 0 0 clamp(210px, 30vw, 320px);
+    min-width: 0;
+    height: 100%;
+}
+
+.vinyl-wrapper {
+    position: relative;
+    height: 100%;
+    max-height: 100%;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+}
+
+.vinyl,
+.album-cover {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    object-fit: cover;
+}
+
+.vinyl {
+    left: 35%;
+    border-radius: 50%;
+    overflow: hidden;
+    z-index: 1;
+}
+
+
+.vinyl-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: rotateVinyl 8s linear infinite;
+    animation-play-state: paused;
+}
+
+.album-cover {
+    left: 0;
+    z-index: 2;
+}
+.vinyl-wrapper.playing .vinyl-image {
+    animation-play-state: running;
+}
+
+@keyframes rotateVinyl {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ІНФОРМАЦІЯ ПРО ТРЕК */
+.music-tracks {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 380px;
+    height: 100%;
+}
+
+
+.track {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    gap: 12px;
+    margin: 0;
+
+    box-sizing: border-box;
+}
+.track-info {
+    width: 100%;
+    text-align: left;
+    margin: 0;
+}
+
+.track-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(17px, 2vw, 22px);
+    color: var(--highlight);
+    margin: 0 0 6px;
+}
+
+.track-info p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+}
+/* ВЛАСНИЙ AUDIO PLAYER */
+.custom-player {
+    display: flex;
+    align-items: center;
+    gap: clamp(6px, 1vw, 14px);
+    border-radius: 4px;
+    max-width: 380px;
+    min-width: 0;
+    padding: 8px 12px;
+    background: var(--accent);
+    box-sizing: border-box;
+}
+
+.custom-player button {
+    flex-shrink: 0;
+    border: none;
+    background: none;
+    color: var(--highlight);
+    cursor: pointer;
+    font-size: 17px;
+    transition: .2s;
+}
+
+.custom-player button:hover {
+    color: var(--text);
+}
+
+.play-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    border-radius: 50%;
+    color: var(--highlight) !important;
+}
+
+.current-time,
+.duration {
+    flex: 0 0 auto;
+    color: var(--highlight);
+    font-size: 12px;
+    min-width: 32px;
+    font-variant-numeric: tabular-nums;
+}
+
+.progress-bar,
+.volume-slider {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 3px;
+    background: var(--bg);
+    outline: none;
+    cursor: pointer;
+}
+
+.progress-bar {
+    flex: 1 1 auto;
+    min-width: 25px;
+}
+
+.volume-slider {
+    flex: 0 0 65px;
+    width: 65px;
+}
+
+.progress-bar::-webkit-slider-thumb,
+.volume-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--bg);
+    cursor: pointer;
+}
+
+.progress-bar::-moz-range-thumb,
+.volume-slider::-moz-range-thumb {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+    background: var(--bg);
+    cursor: pointer;
+}
+
+.music-counter {
+    margin-top: 22px;
+    color: var(--text);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+/* ADVICE */
+
+.advice-section {
+    padding: 80px 20px;
+    background: var(--surface);
+    text-align: center;
+}
+
+.advice-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.advice-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.advice-content > p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.advice-content .section-subtitle {
+    color: var(--highlight);
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+#adviceForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+#adviceForm input,
+#adviceForm textarea {
+    width: 100%;
+    padding: 15px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+#adviceForm input:focus,
+#adviceForm textarea:focus {
+    border-color: var(--muted);
+}
+
+#adviceForm input::placeholder,
+#adviceForm textarea::placeholder {
+    color: var(--muted);
+}
+
+#adviceForm textarea {
+    resize: vertical;
+}
+
+#adviceForm button {
+    padding: 15px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+#adviceForm button:hover {
+    color: var(--highlight);
+    border-color: var(--highlight);
+}
+
+#adviceStatus {
+    min-height: 20px;
+    font-size: 14px;
+    color: var(--highlight);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* CART */
+
+.overlay,
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(1, 1, 1, .7);
+    opacity: 0;
+    visibility: hidden;
+    transition: .25s;
+    z-index: 10;
+}
+
+.overlay.active,
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: min(430px, 100%);
+    height: 100%;
+    padding: 25px;
+    background: var(--surface);
+    z-index: 11;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: .3s;
+}
+
+.cart-panel.open {
+    transform: translateX(0);
+}
+
+.cart-heading,
+.modal-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-heading h2,
+.modal-heading h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.close-button {
+    border: none;
+    background: none;
+    color: var(--text);
+    font-size: 30px;
+    transition: color .2s;
+}
+
+.close-button:hover {
+    color: var(--highlight);
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px 0;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 65px 1fr auto;
+    gap: 12px;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-item img {
+    width: 65px;
+    height: 70px;
+    object-fit: cover;
+}
+
+.cart-item h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.cart-item p {
+    font-size: 13px;
+    color: var(--highlight);
+}
+
+.quantity {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.quantity button {
+    width: 25px;
+    height: 25px;
+    background: var(--surface-light);
+    color: var(--text);
+    border: 1px solid var(--border);
+    transition: .2s;
+}
+
+.quantity button:hover {
+    border-color: var(--highlight);
+    color: var(--highlight);
+}
+
+.remove-button {
+    border: none;
+    background: none;
+    color: var(--highlight);
+    font-size: 11px;
+    transition: .2s;
+}
+
+.remove-button:hover {
+    color: var(--text);
+}
+
+.cart-empty {
+    text-align: center;
+    color: var(--muted);
+    padding: 40px 0;
+}
+
+.cart-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 13px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.final-total {
+    color: var(--highlight);
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.cart-footer .main-button {
+    width: 100%;
+}
+
+/* CHECKOUT MODAL */
+
+.modal-overlay {
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.checkout-modal,
+.success-modal {
+    width: min(500px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    transform: translateY(15px);
+    transition: .25s;
+}
+
+.modal-overlay.active .checkout-modal,
+.modal-overlay.active .success-modal {
+    transform: translateY(0);
+}
+
+.checkout-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.checkout-modal label {
+    font-size: 13px;
+    color: var(--text);
+}
+
+.checkout-modal input,
+.checkout-modal textarea {
+    resize: vertical;
+}
+
+.delivery-options {
+    display: flex;
+    gap: 20px;
+    padding: 8px 0;
+}
+
+.delivery-options .radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.delivery-options input {
+    width: auto;
+    accent-color: var(--highlight);
+}
+
+
+/* ПІДСУМКИ ЗАМОВЛЕННЯ */
+
+.order-summary {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    margin-top: 10px;
+}
+
+.order-summary strong {
+    color: var(--highlight);
+}
+
+.submit-button {
+    width: 100%;
+}
+
+.form-note {
+    color: var(--muted);
+    text-align: center;
+    font-size: 11px;
+}
+
+/* SUCCESS MODAL */
+
+.success-modal {
+    text-align: center;
+    width: min(400px, 100%);
+}
+
+.success-icon {
+    font-size: 45px;
+    color: var(--highlight);
+    margin-bottom: 15px;
+}
+
+.success-modal h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.success-modal p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+/* Анімація зникнення */
+
+.music-player.is-exiting-next .music-center,
+.music-player.is-exiting-next .music-tracks {
+    animation: exitNext 0.25s ease forwards;
+}
+
+.music-player.is-exiting-prev .music-center,
+.music-player.is-exiting-prev .music-tracks {
+    animation: exitPrev 0.25s ease forwards;
+}
+
+/* Анімація появи */
+
+.music-player.is-entering-next .music-center,
+.music-player.is-entering-next .music-tracks {
+    animation: enterNext 0.45s ease forwards;
+}
+
+.music-player.is-entering-prev .music-center,
+.music-player.is-entering-prev .music-tracks {
+    animation: enterPrev 0.45s ease forwards;
+}
+
+@keyframes exitNext {
+    to {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+}
+
+@keyframes exitPrev {
+    to {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+}
+
+@keyframes enterNext {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes enterPrev {
+    from {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    /* Товари */
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    /* Доставка */
+    .delivery-section {
+        gap: clamp(20px, 4vw, 30px);
+    }
+
+    /* Категорії */
+    .categories-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(12px, 2vw, 20px);
+    }
+
+    .category-card {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        min-width: 0;
+    }
+
+    .category-card h3 {
+        padding: clamp(10px, 2vw, 14px);
+        font-size: clamp(14px, 2vw, 18px);
+    }
+}
+
+
+@media (max-width: 600px) {
+    .header {
+        height: auto;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 0px 7%;
+        text-align: left;
+        
+    }
+
+    
+
+    .menu-section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2,
+    .about-section h2,
+    .delivery-section h2 {
+        font-size: 32px;
+    }
+
+    .filters {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: 15px;
+        margin-bottom: 35px;
+    }
+
+    .product-grid {
+        gap: 25px 13px;
+    }
+
+    .product-card h3 {
+        font-size: 16px;
+    }
+
+    .product-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }   
+
+    .category-card img {
+        bottom: -20;
+    }
+
+    
+
+}
+
+
+/* АДАПТАЦІЯ МУЗИЧНОГО ПЛЕЄРА */
+
+/* Планшети та невеликі ноутбуки */
+@media (max-width: 1000px) {
+
+
+    .music-player{
+        height: 200px;
+    }
+    .music-center {
+        padding-right: 20px;
+        box-sizing: border-box;
+    }
+    .track {
+        max-width: 320px;
+        margin-left: 18px;
+    }
+
+    .music-tracks {
+        max-width: 320px;
+    }
+
+    .track-info h3 {
+        font-size: clamp(16px, 2vw, 19px);
+    }
+
+    .track-info p {
+        font-size: 12px;
+    }
+
+    .custom-player {
+        gap: 6px;
+        padding: 0 7px;
+    }
+
+    .play-button {
+        width: 34px;
+        height: 34px;
+        flex-basis: 34px;
+    }
+
+    .current-time,
+    .duration {
+        min-width: 28px;
+        font-size: 10px;
+    }
+
+    .volume-slider {
+        flex-basis: 40px;
+        width: 40px;
+    }
+}
+
+/* Мобільні телефони */
+@media (max-width: 750px) {
+    .music-section {
+        min-height: 0;
+        padding: 65px 5%;
+    }
+
+    .music-section h2 {
+        font-size: 30px;
+    }
+
+    
+    .vinyl-wrapper {
+        width: min(100%, 210px);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .music-description {
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 0 auto 35px;
+        width: 80%;
+        text-align: center;
+    }
+
+    .music-player {
+        display: grid;
+        grid-template-columns: 38px minmax(0, 1fr) 38px;
+        grid-template-rows: auto auto;
+        align-items: center;
+        justify-items: center;
+        column-gap: 8px;
+        row-gap: 20px;
+        width: 100%;
+        height: auto;
+    }
+    .music-arrow {
+        width: 36px;
+        height: 36px;
+        flex-basis: 36px;
+        justify-self: center;
+        align-self: center;
+    }
+
+    #prevTrack {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    #nextTrack {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    .music-center {
+        grid-column: 2;
+        grid-row: 1;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: fit-content;
+        height: fit-content;
+        min-width: 0;
+        aspect-ratio: auto;
+        justify-self: center;
+    }
+    .vinyl-wrapper {
+        position: relative;
+        width: 180px;
+        height: 180px;
+        aspect-ratio: 1 / 1;
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .vinyl {
+        left: 25%;
+    }
+
+    .music-tracks {
+        grid-column: 1 / -1;
+        grid-row: 2;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-width: 0;
+    }
+    .track {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        min-height: 145px;
+
+        margin: 0 auto;
+        padding: 16px;
+
+        box-sizing: border-box;
+    }
+
+
+
+    
+    .track-info h3 {
+        font-size: 19px;
+    }
+
+    .track-info p {
+        font-size: 13px;
+    }
+
+
+    .play-button {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+    }
+
+    .current-time,
+    .duration {
+        min-width: 27px;
+        font-size: 10px;
+    }
+
+
+    .track-info {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    .custom-player {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        box-sizing: border-box;
+        gap: 7px;
+        padding: 4px 8px;
+    }
+
+    .progress-bar {
+        flex: 1 1 0;
+        min-width: 15px;
+    }
+
+    .volume-slider {
+        display: none;
+    }
+}
+
+/* Дуже вузькі телефони */
+@media (max-width: 380px) {
+    .music-section {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .music-player {
+        grid-template-columns: 32px minmax(0, 1fr) 32px;
+        column-gap: 5px;
+    }
+
+    .music-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+
+    .vinyl-wrapper {
+        width: min(100%, 180px);
+    }
+
+    .track {
+        max-width: 100%;
+    }
+
+    .custom-player {
+        gap: 5px;
+        padding: 0 4px;
+    }
+
+    .current-time,
+    .duration {
+        min-width: 24px;
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 450px) {
+    .categories-grid {
+        gap: 12px;
+    }
+
+    .category-card{
+        height: 120px;
+    }
+
+    .category-card h3 {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .category-card img {
+        height: 150px;
+    }
+}
+@media (max-width: 380px) {
+
+    .music-tracks {
+        width: 100%;
+    }
+
+    .track {
+        max-width: 100%;
+    }
+
+    .custom-player {
+        gap: 5px;
+        padding: 0 4px;
+    }
+
+    .current-time,
+    .duration {
+        min-width: 24px;
+        font-size: 9px;
+    }
+
+    .play-button {
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
+    }
+}
