@@ -7,7 +7,7 @@ const products = [
         price: 185,
         weight: "150 г",
         description: "Ніжний шоколадний чізкейк на хрусткій основі з печива, вкритий шоколадним ганашем та шоколадною крихтою.",
-        image: "images/cake1.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/cake1.webp?raw=true"
     },
     {
         id: 2,
@@ -16,7 +16,7 @@ const products = [
         price: 75,
         weight: "35 г / шт.",
         description: "Вишукані мигдальні макарони з ніжною шоколадною начинкою, хрусткою оболонкою та золотистим декором у вигляді павучків.",
-        image: "images/pastries3.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pastries3.webp?raw=true"
     },
     {
         id: 3,
@@ -25,7 +25,7 @@ const products = [
         price: 65,
         weight:"55 г / шт.",
         description:"Шоколадне печиво Oreo з ніжною кремовою начинкою, хрусткою текстурою та кумедним декором у вигляді оченят.",
-        image: "/images/cookie1.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/cookie1.webp?raw=true"
     },
     {
         id: 4,
@@ -34,7 +34,7 @@ const products = [
         price: 95,
         weight:"80 г / шт.",
         description:"Ніжні шоколадні цукерки у формі черепів із насиченим какао-смаком, гладкою текстурою та витонченими деталями.",
-        image: "/images/chocolate1.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/chocolate1.webp?raw=true"
     },
     {
         id: 5,
@@ -43,7 +43,7 @@ const products = [
         price: 145,
         weight:"250 мл / шт.",
         description:"Ароматний пряний напій із насиченим темним кольором, скибочками апельсина та лимона, зірочками бадьяну, паличкою кориці й ароматним кардамоном.",
-        image: "/images/drinks2.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/drinks2.webp?raw=true"
     },
     {
         id: 6,
@@ -52,7 +52,7 @@ const products = [
         price: 110,
         weight:"95 г / шт.",
         description:"Щільний темний шоколадний брауні, загорнутий у хвилясті бинти з глазурі, пильно стежить за гостем цукровими очима.",
-        image: "/images/pastries1.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pastries1.webp?raw=true"
     },
     {
         id: 7,
@@ -61,7 +61,7 @@ const products = [
         price: 45,
         weight:"50 г / шт.",
         description:"Ніжне пісочне печиво, вкрите білою глазур’ю та темним шоколадом. Кожна половинка прикрашена витонченим візерунком павутинки з білої глазурі.",
-        image: "/images/cookie2.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/cookie2.webp?raw=true"
     },
     {
         id: 8,
@@ -70,7 +70,7 @@ const products = [
         price: 95,
         weight:"120 г / шт.",
         description:"Ніжний шоколадний капкейк із насиченим какао-смаком, прикрашений пишною бордовою шоколадною кремовою шапочкою.",
-        image: "/images/pastries2.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pastries2.webp?raw=true"
     },
     {
         id: 9,
@@ -79,7 +79,7 @@ const products = [
         price: 90,
         weight:"100 г / шт.",
         description:"Квадратні шматочки насиченого вологого шоколадного брауні з характерною хрусткою глянцевою скоринкою та їстівними помаранчевими гарбузиками.",
-        image: "/images/pastries4.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pastries4.webp?raw=true"
     },
     {
         id: 10,
@@ -88,7 +88,7 @@ const products = [
         price: 115,
         weight:"250 мл / шт.",
         description:"Освіжаючий авторський напій насиченого фіолетового відтінку на основі синього чаю анчан із додаванням льоду та яскравого соку лайма.",
-        image: "/images/drinks1.webp"
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/drinks1.webp?raw=true"
     }
 ];
 
@@ -155,32 +155,32 @@ function renderCategories() {
         {
             name: "Усі десерти",
             value: "all",
-            image: "images/all-desserts.png"
+            image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pngimages/all-desserts.png?raw=true"
         },
         {
             name: "Торти",
             value: "Торти",
-            image: "images/cakes.png"
+            image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pngimages/cakes.png?raw=true"
         },
         {
             name: "Тістечка",
             value: "Тістечка",
-            image: "images/pastries.png"
+            image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pngimages/pastries.png?raw=true"
         },
         {
             name: "Печиво",
             value: "Печиво",
-            image: "images/cookies.png"
+            image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pngimages/cookies.png?raw=true"
         },
         {
             name: "Шоколад",
             value: "Шоколад",
-            image: "images/chocolate.png"
+            image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pngimages/chocolate.png?raw=true"
         },
         {
             name: "Напої",
             value: "Напої",
-            image: "images/drinks.png"
+            image: "https://github.com/TaniaOlshevska/Charmed/blob/main/images/pngimages/drinks.png?raw=true"
         }
         
     ];
@@ -681,14 +681,7 @@ document.getElementById("checkoutForm").addEventListener(
             if (!product) return "";
 
             // Отримання повного URL фотографії
-            const imageUrl = new URL(
-                product.image,
-                window.location.href
-            ).href;
-
-            console.log("Назва товару:", product.name);
-            console.log("Шлях до фото:", product.image);
-            console.log("Повна адреса фото:", imageUrl);
+            const imageUrl = product.image;
 
             return `
                 <table width="100%" cellpadding="0" cellspacing="0"
@@ -909,36 +902,36 @@ const tracks = [
     {
         title: "Cemetery Drive",
         artist: "My Chemical Romance",
-        image: "images/TCFSR.webp",
-        audio: "music/CemeteryDrive.mp3",
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/musictracks/TCFSR.webp?raw=true",
+        audio: "https://github.com/TaniaOlshevska/Charmed/blob/main/music/BringMeToLife.mp3",
         description: "Three Cheers for Sweet Revenge is the second studio album by the American rock band My Chemical Romance, released on June 8, 2004, via Reprise Records. Produced by Howard Benson, the album blends emo, alternative rock, post-hardcore, pop-punk, and punk rock."
     },
     {
         title: "I Don't Wanna Be Me",
         artist: "Type O Negative",
-        image: "images/TON.webp",
-        audio: "music/IDontWannaBeMe.mp3",
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/musictracks/TON.webp?raw=true",
+        audio: "https://github.com/TaniaOlshevska/Charmed/blob/main/music/JoinMeInDeath.mp3",
         description: "Life Is Killing Me is the sixth studio album by American gothic metal band Type O Negative, released on June 17, 2003, via Roadrunner Records. It was the band's final album on Roadrunner and their last to feature a drum machine."
     },
     {
         title: "Torture",
         artist: "Picture Me Broken",
-        image: "images/PMB.webp",
-        audio: "music/Torture.mp3",
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/musictracks/PMB.webp?raw=true",
+        audio: "https://github.com/TaniaOlshevska/Charmed/blob/main/music/Torture.mp3",
         description: "Mannequins is a four-track EP by American rock band Picture Me Broken , released on December 18, 2012, through Standby Records. It blends alternative metal, post-hardcore, melodic metalcore, and hard rock, combining heavy guitar riffs, powerful drums and emotional piano melodies."
     },
     {
         title: "Bring Me To Life",
         artist: "Evanescense",
-        image: "images/eva.webp",
-        audio: "music/BringMeToLife.mp3",
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/musictracks/eva.webp?raw=true",
+        audio: "https://github.com/TaniaOlshevska/Charmed/blob/main/music/BringMeToLife.mp3",
         description: "Fallen is the debut studio album by American rock band Evanescence , released in 2003. Blending alternative rock, gothic rock, and nu metal, it combines haunting piano melodies, heavy guitar riffs, orchestral elements, and Amy Lee’s powerful, emotionally charged vocals."
     },
     {
         title: "Join Me In Death",
         artist: "HIM",
-        image: "images/HIM.webp",
-        audio: "music/JoinMeInDeath.mp3",
+        image: "https://github.com/TaniaOlshevska/Charmed/blob/main/musictracks/HIM.webp?raw=true",
+        audio: "https://github.com/TaniaOlshevska/Charmed/blob/main/music/JoinMeInDeath.mp3",
         description: "Razorblade Romance is a dark, melancholic journey through the beautiful yet destructive sides of love. Blending gothic rock, alternative rock and metal with atmospheric keyboards and heavy guitars."
     }
 ];
