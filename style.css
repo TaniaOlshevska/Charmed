@@ -129,7 +129,7 @@ nav a:hover {
     justify-content: center;
     text-align: center;
 
-    background-image: url("https://github.com/TaniaOlshevska/Charmed/blob/main/images/bgimages/hero.jpg?raw=true");
+    background-image: url("images/bgimages/hero.jpg");
     background-size:cover;
     background-position: center 60%;
     background-repeat: no-repeat;
@@ -388,7 +388,7 @@ nav a:hover {
 .delivery-section {
     padding: 80px 10%;
     display: grid;
-    background-image: url("https://github.com/TaniaOlshevska/Charmed/blob/main/images/bgimages/bgdelivery.png?raw=true");
+    background-image: url("images/bgimages/bgdelivery.png");
     background-size:cover;
     background-position: center ;
     background-repeat: no-repeat;
@@ -422,7 +422,7 @@ nav a:hover {
 .about-section {
     min-height: 750px;
 
-    background-image: url("https://github.com/TaniaOlshevska/Charmed/blob/main/images/bgimages/Vector.jpg?raw=true");
+    background-image: url("images/bgimages/Vector.jpg");
     background-size: 100%;
     background-position: center 5%;
     background-repeat: no-repeat;
