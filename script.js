@@ -681,7 +681,10 @@ document.getElementById("checkoutForm").addEventListener(
             if (!product) return "";
 
             // Отримання повного URL фотографії
-            const imageUrl = product.image;
+            const imageUrl = new URL(
+                product.image,
+                "https://taniaolshevska.github.io/Charmed/"
+            ).href;
 
             return `
                 <table width="100%" cellpadding="0" cellspacing="0"
