@@ -638,10 +638,18 @@ document.getElementById("checkoutForm").addEventListener(
 
         const submitButton = event.submitter;
 
+        // Блокування кнопки
         if (submitButton) {
             submitButton.disabled = true;
             submitButton.textContent = "Надсилання...";
         }
+
+        // Показ спінера
+        document.getElementById("loadingOverlay")
+            .classList.add("active");
+
+        // Блокування прокручування сторінки
+        document.body.style.overflow = "hidden";
 
         const name =
             document.getElementById("customerName").value.trim();
@@ -856,6 +864,14 @@ document.getElementById("checkoutForm").addEventListener(
 
         } finally {
 
+            // Приховування спінера
+            document.getElementById("loadingOverlay")
+                .classList.remove("active");
+
+            // Відновлення прокручування
+            document.body.style.overflow = "";
+
+            // Розблокування кнопки
             if (submitButton) {
                 submitButton.disabled = false;
                 submitButton.textContent = "Підтвердити замовлення";
@@ -1325,3 +1341,21 @@ adviceForm.addEventListener("submit", async function (event) {
     button.textContent = "Надіслати пораду";
 
 });
+
+
+// Реєстрація Service Worker
+if ("serviceWorker" in navigator) {
+
+    window.addEventListener("load", () => {
+
+        navigator.serviceWorker.register("./sw.js")
+            .then(() => {
+                console.log("Charmed Service Worker активовано");
+            })
+            .catch(error => {
+                console.error("Service Worker error:", error);
+            });
+
+    });
+
+}
